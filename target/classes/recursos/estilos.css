@@ -1,0 +1,55 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #BBA9BB;
+}
+
+.label {
+    -fx-font-size: 13px;
+    -fx-text-fill:#33003a;
+}
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8C4966;
+}
+
+.text-field {
+    -fx-pref-width: 220px;
+    -fx-background-radius: 6;
+    }
+    
+.text-field:focused {
+    -fx-text-box-border : #FF5733;
+    -fx-focus-color : #FF5733;
+    }    
+    
+.button {
+    -fx-background-color: #e40058;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.button:hover{
+    -fx-background-color: #FF689D;
+}
+
+.buttonLimpiar{
+    -fx-background-color: #940084;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 10 25 10 25;
+}
+.buttonLimpiar:hover{
+    -fx-background-color: #d800cc;
+}
+.list-view {
+    -fx-background-color: #d8b8f8;
+    -fx-border-color: #6844fc;
+    -fx-border-radius: 6;
+}
+
